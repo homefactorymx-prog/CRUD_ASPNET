@@ -1,0 +1,55 @@
+# Build output
+/bin/
+/obj/
+/artifacts/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+/packages/
+# NuGet v3
+project.lock.json
+
+# Entity Framework
+Migrations/
+
+# User secrets and local config
+secrets.json
+appsettings.*.Local.json
+.env
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Logs
+*.log
+
+# Generated static files
+wwwroot/lib/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains Rider caches
+.idea/
+*.sln.iml
+
+# DotNet watch
+.dotnet/
